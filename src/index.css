@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+    --font-heading: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+
+    --color-background: #ffffff;
+    --color-foreground: #000000;
+    --color-card: #ffffff;
+    --color-card-foreground: #000000;
+    --color-popover: #ffffff;
+    --color-popover-foreground: #000000;
+    --color-primary: #FFD500;
+    --color-primary-foreground: #000000;
+    --color-secondary: #FF3366;
+    --color-secondary-foreground: #000000;
+    --color-muted: #e0e0e0;
+    --color-muted-foreground: #000000;
+    --color-accent: #00E676;
+    --color-accent-foreground: #000000;
+    --color-destructive: #FF3B30;
+    --color-border: #000000;
+    --color-input: #000000;
+    --color-ring: #000000;
+
+    --radius-sm: 0px;
+    --radius-md: 0px;
+    --radius-lg: 0px;
+    --radius-xl: 0px;
+    --radius-2xl: 0px;
+    --radius-3xl: 0px;
+    --radius-4xl: 0px;
+    --radius: 0px;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #000000;
+  --border: #000000;
+  --radius: 0px;
+}
+
+.dark {
+  --background: #111111;
+  --foreground: #ffffff;
+  --border: #ffffff;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans font-bold antialiased;
+  }
+}
+
+@layer utilities {
+    .border-neo {
+        border: 4px solid var(--color-border);
+    }
+    .shadow-neo {
+        box-shadow: 6px 6px 0px 0px var(--color-border);
+    }
+    .hover-shadow-neo:hover {
+        box-shadow: 8px 8px 0px 0px var(--color-border);
+        transform: translate(-2px, -2px);
+    }
+    .active-press-neo:active {
+        box-shadow: 0px 0px 0px 0px var(--color-border) !important;
+        transform: translate(6px, 6px) !important;
+    }
+}
